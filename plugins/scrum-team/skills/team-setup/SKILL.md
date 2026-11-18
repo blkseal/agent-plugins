@@ -20,7 +20,7 @@ metadata:
    - project Definition of Done,
    - code standards (keep the template's defaults unless the project's docs say otherwise),
    - sensitive code (template defaults plus project areas the human names) and human review paths (CI workflows, billing, auth, migrations…), plus extra rules for the risk classifiers,
-   - parallelism (areas that can run side by side, max developers),
+   - parallelism (pairs of work that must never run at the same time),
    - commit convention,
    - official docs domains developers should check.
 3. **Show the draft** to the human as a compact summary and apply their corrections.
@@ -34,7 +34,7 @@ metadata:
 6. **Tell the human** the next step: `/scrum-team:sprint` with a goal.
 
 ## Example
-User: "set up the scrum team here" → finds `backend/*.slnx` and `frontend/package.json` → proposes key `BIL`, commands `dotnet test`, `npm test`, parallelism "1 backend + 1 frontend" → human confirms → files written.
+User: "set up the scrum team here" → finds `backend/*.slnx` and `frontend/package.json` → proposes key `BIL`, commands `dotnet test`, `npm test`, parallelism "never two migration tickets at once" → human confirms → files written.
 
 ## Troubleshooting
 - **No build or test commands found** → write `TODO` in the config, and make "agree build/test commands" the first ticket.

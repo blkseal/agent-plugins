@@ -47,8 +47,7 @@ Paths that always need a human approval before commit, one git glob per line in 
 Extra rules for the risk classifiers (when a human must look): <e.g. "any change to pricing rules">
 
 ## Parallelism
-- max_parallel_developers: <n> (each developer runs with its own pair reviewer)
-- Areas that may run side by side: <e.g. backend + frontend>
+The Scrum Master asks the human for the sprint's max developers at sprint start, then runs every Ready ticket with no dependency or scope conflict at once, up to that max, after the architect approves the wave. Each developer runs with its own pair reviewer.
 - Never in parallel: <e.g. two tickets that add database migrations>
 
 ## Commits

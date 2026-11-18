@@ -22,7 +22,7 @@ One or two sentences: the user-visible or system outcome.
 - Project skill to follow, if any (e.g. `/backend-feature`).
 
 ## Scope
-Paths the developer may create or change (globs allowed). Anything else is out of scope.
+Paths the developer may create or change (globs allowed). Anything else is out of scope; adding paths needs the human's approval.
 
 ## Acceptance criteria
 1. Given … when … then … (testable, one behaviour each)

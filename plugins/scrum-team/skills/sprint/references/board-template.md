@@ -5,7 +5,7 @@ File: `<backlog_path>/BOARD.md`. One table, the single overview of the sprint. T
 ```markdown
 # Board
 
-Sprint: <n> · Goal: <one line> · Updated: <yyyy-mm-dd>
+Sprint: <n> · Goal: <one line> · Max developers: <n | No limit> · Updated: <yyyy-mm-dd>
 
 | Id | Title | Type | Status | Owner | Depends on | Area |
 | --- | --- | --- | --- | --- | --- | --- |

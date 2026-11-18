@@ -44,9 +44,11 @@ Project config: .claude/scrum-team.md. Each developer's last report: <paste>
 Use your output format.
 ```
 
-## Risk classifier (three in one message)
-`Vote on the staged diff for batch <KEY>-<n>, <KEY>-<m> (<ticket paths>). Project config: .claude/scrum-team.md.`
+## Risk classifier (tie-breaker, only when the code auditor and the Scrum Master disagree)
+`Vote on the WHOLE staged diff for batch <KEY>-<n>, <KEY>-<m> (<ticket paths>). Project config: .claude/scrum-team.md.`
+Never pass the other two votes or their reasons: the tie-breaker judges with fresh context.
 
 ## Architect
 Plan review: `Plan review. Draft tickets: <paths>. Check the split, scopes and order against the architecture.`
+Parallel review: `Parallel review. Proposed wave: <ticket paths>. Already In Progress: <ticket paths, or "nobody">. Approve only if every ticket can run at the same time as all the others.`
 Sweep: `Architecture sweep of the whole repository. Report ticket proposals only for real violations.`
