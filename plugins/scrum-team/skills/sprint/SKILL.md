@@ -41,6 +41,11 @@ You plan, delegate, gate and report. You do not write production code yourself.
 - **AI approval before any spawn.** Send the proposed wave to `scrum-team:architect` for a **parallel review** (prompt in `references/prompts.md`). `APPROVED` → delegate the wave. `CHANGES_REQUIRED` → move the tickets it names to a later wave (never widen a Scope to fix a conflict) and delegate the rest; no re-review is needed for a wave that only shrank. Do this for every wave, including one that only adds tickets beside developers already running. A one-ticket wave with nobody In Progress needs no review.
 
 ## Step 3: Delegate in pairs
+Pick each subagent's model for quality and safety first: the stronger model for reviewers and auditors on medium or
+large tickets or any real logic, the security reviewer, the architect, and developers on money, personal or bank
+data, concurrency, auth, validation or migrations; the faster model for small tickets, pure moves, UI wiring with a
+clear spec, texts, tests and docs. A developer on the faster model stops with `BLOCKED` on any point the ticket
+does not decide.
 For each ticket in the approved wave, spawn one `scrum-team:developer` and, at its first checkpoint, one
 `scrum-team:pair-reviewer` for the same ticket. Send all developer spawns of the wave in the
 same message. Use the prompts in `references/prompts.md`. Set the ticket to **In Progress** with owner
