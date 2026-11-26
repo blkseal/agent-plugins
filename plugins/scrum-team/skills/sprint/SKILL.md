@@ -48,7 +48,7 @@ same message. Use the prompts in `references/prompts.md`. Set the ticket to **In
 
 ## Step 4: Pair loop, then the gate (per ticket, as each developer reports)
 1. `BLOCKED` → set **Blocked**, answer from context or ask the human (always the human when it asks for paths outside its Scope), then set **In Progress** and resume the same developer.
-2. `CHECKPOINT n/N` → send the report to the ticket's pair reviewer (spawn it the first time, resume it after, so it keeps the history). Then resume the developer with its feedback: `FIX_FIRST` → "fix these, then continue"; `CONTINUE` → "continue" plus any nits. `ESCALATE` items → decide yourself from context, or ask the human.
+2. `CHECKPOINT n/N` → for an **S** ticket, reply "continue" without a pair review (its reviewer reads the whole change once, at `READY_FOR_REVIEW`). Otherwise send the report to the ticket's pair reviewer (spawn it the first time, resume it after, so it keeps the history). Then resume the developer with its feedback: `FIX_FIRST` → "fix these, then continue"; `CONTINUE` → "continue" plus any nits. `ESCALATE` items → decide yourself from context, or ask the human.
 3. `READY_FOR_REVIEW` → send the report to the pair reviewer for a final pass. `FIX_FIRST` → back to the developer. `READY` → the ticket's files stay staged; set **Awaiting Gate**.
 4. The pair reviewer's out-of-scope findings → create them as Backlog tickets.
 5. **Decide whether to run the gate now.** The gate (code review, security review, risk vote) is expensive, so it runs on a **batch** of Awaiting Gate tickets, not on every ticket. This is your call. Run `/scrum-team:commit-gate` on all Awaiting Gate tickets when any of these hold:
@@ -58,6 +58,8 @@ same message. Use the prompts in `references/prompts.md`. Set the ticket to **In
    - the sprint is closing, or the session is about to end. Never leave a batch unreviewed at sprint close.
    Otherwise build the next wave from the Ready tickets (Step 2) and let the batch grow.
 6. The gate loops findings back to the right developer, caps review at 3 rounds, asks the human when needed, commits, and sets the batch to **Done**.
+
+7. **After each commit** (one ticket, or a group of tickets that ran together): update the board's hand-off (done, next, open questions) and remind the human to continue in a **new session** ("continue the sprint"), so the next ticket starts with a small context.
 
 ## Step 5: Close the sprint
 1. `scrum-team:architect` **sweep** → create tickets from its proposals.

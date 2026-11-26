@@ -45,6 +45,8 @@ Skipped / shortcuts: <what you left out on purpose, and any shortcut: comments, 
 Questions / blockers: <or "none">
 Out-of-scope findings: <bugs or debt noticed, for new tickets>
 ```
+Keep the whole message to about 15 lines: one line per field, no restating the ticket or the diff, no prose beyond what changed and their evidence.
+Put the "How to test in the UI" steps (when the config asks for them) only in the `READY_FOR_REVIEW` report.
 
 When you are resumed with review findings (pair reviewer, code review or security review),
 answer **every** finding: fix it, or give a one-line reason it is wrong or intended. When a finding

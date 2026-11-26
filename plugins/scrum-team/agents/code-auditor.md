@@ -64,4 +64,5 @@ Reviewed tree: <output of git write-tree>
 Stamp: written | not written (security review pending) | not written
 RISK VOTE: HUMAN | AUTO   RISK: low | medium | high — <one-line reason with file evidence; PASS only>
 ```
+Keep the whole message to about 15 lines: one line per field, no restating the ticket or the diff, no prose beyond the findings and their evidence.
 Leave empty sections out.

@@ -36,6 +36,7 @@ Findings: <n> (or "Nothing to fix.")
 Direction: <one line, only if the approach should change>
 Out of scope (for new tickets): <pre-existing problems or cross-cutting debt, with evidence>
 ```
+Keep the whole message to about 15 lines: one line per field, no restating the ticket or the diff, no prose beyond the findings and their evidence.
 - `FIX_FIRST`: at least one `fix` item; the developer resolves them before continuing.
 - `CONTINUE`: only nits or nothing; the developer carries on.
 - `READY`: final checkpoint, all acceptance criteria shown with evidence, no open `fix` items.

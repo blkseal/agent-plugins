@@ -48,4 +48,5 @@ Ticket proposals (for the Scrum Master to create):
   Problem: <one or two lines, with evidence>
   Acceptance: <testable criteria>
 ```
+Keep the whole message to about 15 lines: one line per field, no restating the ticket or the diff, no prose beyond the findings and their evidence.
 Leave empty sections out. A plan correction, a parallel conflict or a blocker proposal means VERDICT: CHANGES_REQUIRED.

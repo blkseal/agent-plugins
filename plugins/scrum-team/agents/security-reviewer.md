@@ -37,3 +37,4 @@ Pre-existing (for new tickets): <vulnerabilities this diff did not introduce>
 Reviewed tree: <output of git write-tree>
 Stamp: written | not written
 ```
+Keep the whole message to about 15 lines: one line per field, no restating the ticket or the diff, no prose beyond the findings and their evidence.
